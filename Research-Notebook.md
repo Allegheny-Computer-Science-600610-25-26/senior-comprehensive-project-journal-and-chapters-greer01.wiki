@@ -96,7 +96,7 @@ Some challenges that I faced when leaving this meeting and beginning to make the
 
 These were all things I took into consideration when finalizing this chapter. 
 
-**#11 December 3rd 2025: Making Sure Everything is Done **
+**#11 December 3rd 2025: Making Sure Everything is Done**
 In this last final meeting with my first reader, I wanted to look at all of the requirements for the course and make sure that I have pretty much everything in order that I need to complete for the course. This included making sure my chapters are finalized before the cut off data, as well as making sure everything in my repository was good and filled out. Some things that I takeaway from this meeting were:
 
 - Focus on completing the chapters
