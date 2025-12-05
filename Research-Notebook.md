@@ -1,5 +1,5 @@
 **#1 September 10th 2025: Figuring out my Project**
-In today's meeting with OBC we talkaed about a way to do my comp project that still involved golf, but was different from my original idea that was ultimately not going to work. We came up with an idea ultimately doing the same thing, but using a local AI, rather than online API’s. This idea would be more geared towards interpreting golfer’s data and metrics, rather than solely matching them to a specific golf course location.
+In today's meeting with OBC we talked about a way to do my comp project that still involved golf, but was different from my original idea that was ultimately not going to work. We came up with an idea ultimately doing the same thing, but using a local AI, rather than online API’s. This idea would be more geared towards interpreting golfer’s data and metrics, rather than solely matching them to a specific golf course location.
 
 A major takeaway from this meeting was the idea of the gap that I could highlight in the golf world that dealt with golf metrics and actionable improvement guidance that my project could give. OBC suggested that I look into current systems and how they lack in some areas in which I could take into account with my own project.
 
@@ -19,7 +19,7 @@ In my meeting with OBC today, we further talked about the implementation of the 
 We also talked about the model interface and how it would look, along with how I would organize it for the prototype that I had in Python.
 
 **#3 October 8th 2025: Starting to Think about Presentation**
-On this day in my meeting we bagan going over the things that I needed to begin to work on for the first presentation and the demonstration of the computational artifact. At this point I have a pretty strong understanding of how the prototype works and came together and I had all of the AI Caady aspects working and ready for the demo. We talked about a good outline strategy for the presentation and the demonstration for the class. 
+On this day in my meeting we began going over the things that I needed to begin to work on for the first presentation and the demonstration of the computational artifact. At this point I have a pretty strong understanding of how the prototype works and came together and I had all of the AI Caady aspects working and ready for the demo. We talked about a good outline strategy for the presentation and the demonstration for the class. 
 
 Some key takeaways from these meetings that I took into consideration for my presentation was making sure that my slides were clean and simple, while also making sure that I was hitting on the points I needed to when explaining my project and where I was with it so far. This helped me a lot as this was a stressful point in the course, and at first I was very confused with what I needed to do at this point in time to be in a good spot for my project.
 
@@ -74,7 +74,7 @@ Today in my meeting I began creating an outline of chapter 2, which was related 
 Leaving the meeting that night I came up with a strong outline for the chapter and started to write my introductions section for chapter 2.
 
 **#9 November 12th 2025: Writing the majority of chapter 2**
-Today I met with my first ready to discuss what kind of things I could do to add to my chapter to make it more interesting, while also making tsure to review all of the works that I wanted to include and talk about in order to justify my project and the background behind it. I made sure to include some things suggested to be such as: 
+Today I met with my first ready to discuss what kind of things I could do to add to my chapter to make it more interesting, while also making sure to review all of the works that I wanted to include and talk about in order to justify my project and the background behind it. I made sure to include some things suggested to be such as: 
 
 - A comparison of major golf tracking technologies 
 - Limitations of raw data interpretation 
@@ -97,7 +97,7 @@ Some challenges that I faced when leaving this meeting and beginning to make the
 These were all things I took into consideration when finalizing this chapter. 
 
 **#11 December 3rd 2025: Making Sure Everything is Done**
-In this last final meeting with my first reader, I wanted to look at all of the requirements for the course and make sure that I have pretty much everything in order that I need to complete for the course. This included making sure my chapters are finalized before the cut off data, as well as making sure everything in my repository was good and filled out. Some things that I takeaway from this meeting were:
+In this last final meeting with my first reader, I wanted to look at all of the requirements for the course and make sure that I have pretty much everything in order that I need to complete for the course. This included making sure my chapters are finalized before the cut off date, as well as making sure everything in my repository was good and filled out. Some things that I takeaway from this meeting were:
 
 - Focus on completing the chapters
 - Make sure that all of the posts were completed in the repo 
