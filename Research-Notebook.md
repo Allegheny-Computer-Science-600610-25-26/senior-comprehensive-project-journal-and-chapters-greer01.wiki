@@ -106,4 +106,22 @@ In this last final meeting with my first reader, I wanted to look at all of the 
 
 This meeting made it much more obtainable and less stressful when thinking about all of the things that needed to be done for this class this semester. 
 
+**#12 February 11th 2026: Beginning the Second Semester**
+This was the first meeting back after break, OBC and I began talking about my plans for both the finalization of the computational artifact, and the beginning in writing of the third chapter, the methods chapter. I shared with him and received feedback on my chapter outline, and discussed ways we could build on my tool and make it bigger and better for this semester, some things we came up with:
 
+- Adding some sort of training plan
+- Adding a full profile breakdown of specific skill level
+- Adding a way for all golfers to be included
+
+These new ideas would totally bring the whole computational artifact together and make it look and feel a lot more complete. Another thing that was brough to my attention here was making sure I could justify my technical aspects, and to make sure that these adaptations would be helping me, and not taking away from my main goal of the project.
+
+**#13 February 25th 2026: Reflection on Study Results**
+During this meeting with my first reader, we talked mainly about how I would be using the results I got from my experiment, and how they effected my tool, and how it performs and how it uses interaction. The results showed that my tool functions well, but not always the most efficient, so talking about how we could make it better was a big topic during this discussion. Another thing was how I could look at the results differently and interpret them in another way that could be of more use for me. Some questions that came up from this talk were: 
+
+- What do these results really say?
+- How do they results effect user behavior?
+
+These were important questions to be asking as they added to the way I would be explaining the results in my fourth chapter, and it really gave my grounding to write about as I was kind of lost before this meeting. This meeting overall was a key turning point in the journey of writing this thesis and it showed me how to interpret results effectively, while at the same time knowing which path the take next from how my tool performed. 
+
+**#14  March 25th 2026: Setbacks, and Project Development**
+Throughout my time in the 600/610 course, working on this senior thesis project was an unforgettable experience full of setbacks, as well as forward progress. In all of my meetings with my first and second reader, overcoming these setbacks and turning them into forward progress was a huge role in succeeding. One main setback that I was dealing with around this time was time management in general, around this time, to stay on track with the course, we had to both finalize our tool, and write thesis chapters at the same time. Juggling these two things on top of other courses was a tough and interesting challenge. One way that I got around this setback however, was making sure I was constantly meeting with my first reader and going to him for help on how I could breakup the work flow and stay ahead of the game the whole semester. I was not easy, but with this help I was able to complete it. Throughout all of the meetings, watching my project come together throughout these two semesters was truly amazing and I am extremely proud with what I was able to accomplish in this thesis, and my project.
